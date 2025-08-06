@@ -1,0 +1,45 @@
+body{
+    text-align: center;
+}
+
+
+.btn-container{
+    
+    display:flex;
+  
+    justify-content: center;
+    /* flex-wrap: wrap; */
+}
+
+.btn{
+    width:200px;
+    height:200px;
+    border:10px solid black;
+    border-radius:20%;
+    margin:2.5rem;
+}
+
+.red{
+    background-color: rgba(226, 18, 60, 0.636);
+}
+.green{
+    background-color: rgba(32, 214, 202, 0.511);
+}
+.yellow{
+    background-color: rgba(217, 198, 25, 0.979);
+}
+.purple{
+    background-color: rgba(123, 101, 235, 0.979);
+}
+
+.gameflash{
+    background-color: white;
+}
+
+.userflash{
+    background-color: green;
+}
+
+.bodyBackground{
+    background-color: red;
+}
